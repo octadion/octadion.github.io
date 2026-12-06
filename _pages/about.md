@@ -41,7 +41,8 @@ News
 <div class="news-scroll">
 ∙ [2026-12] Presented <a href="https://arxiv.org/abs/2611.35620">Calibration Beats Robust Training for Worst-Group Coverage</a> at <a href="https://www.acml-conf.org/2026/">ACML 2026</a> in Melbourne<br />
 ∙ [2026-11] One paper (<a href="https://arxiv.org/abs/2611.35620">Calibration Beats Robust Training</a>) accepted to the <a href="https://www.acml-conf.org/2026/">ACML 2026</a> Journal Track (<a href="https://link.springer.com/journal/10994">Machine Learning</a>)<br />
-<!-- TODO: [2026-MM] One paper (<a href="https://arxiv.org/abs/2605.12917">Adaptive Conformal Prediction</a>) accepted to IEA/AIE 2026<br /> -->
+∙ [2026-07] Presented <a href="https://arxiv.org/abs/2605.12917">Adaptive Conformal Prediction for Reliable and Explainable Medical Image Classification</a> at IEA/AIE 2026 in Kuala Lumpur<br />
+∙ [2026-03] One paper (<a href="https://arxiv.org/abs/2605.12917">Adaptive Conformal Prediction</a>) accepted to IEA/AIE 2026<br />
 <!-- TODO: [2026-MM] Serving as reviewer for <a href="https://aaai.org">AAAI 2027</a><br /> -->
 ∙ [2025-11] One paper (<a href="https://doi.org/10.2991/978-94-6463-854-7_19">ASVRI-Legal</a>) published in the proceedings of <a href="https://www.atlantis-press.com/proceedings/bic-24">BIC 2024</a><br />
 <!-- TODO: [2025-MM] Serving as reviewer for <a href="https://aaai.org">AAAI 2026</a><br /> -->
