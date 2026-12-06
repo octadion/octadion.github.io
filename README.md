@@ -14,6 +14,3 @@ Personal research website of One Octadion. Built with Jekyll and AcademicPages; 
 - Top navigation: `_data/navigation.yml`
 - Profile photo: replace `images/profile.jpg` (square)
 - Paper thumbnails: `images/paper_teasers/*.png`
-
-## Still to fill in
-- News lines marked `TODO` in `_pages/about.md` (IEA/AIE acceptance month, AAAI reviewer months) are commented out. Fill in the month and remove `<!-- TODO:` and `-->` to show them.
