@@ -1,0 +1,22 @@
+# main links
+main:
+  - title: "About"
+    url: /#page-top
+
+  - title: "News"
+    url: /#news
+
+  - title: "Publications"
+    url: /#publications
+
+  - title: "Preprints"
+    url: /#preprints
+
+  - title: "Education"
+    url: /#education
+
+  - title: "Experience"
+    url: /#experience
+
+  - title: "Services"
+    url: /#services
